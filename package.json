@@ -1,0 +1,14 @@
+{
+  "name": "kt2-graph-dependencies",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Контрольная точка 2: анализ зависимостей с BFS, DFS и топологической сортировкой",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "viz": "dot -Tpng graph.dot -o graph.png && echo '✅ Граф сохранён в graph.png'"
+  },
+  "dependencies": {
+    "graphviz": "^0.0.9"
+  }
+}
